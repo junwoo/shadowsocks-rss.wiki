@@ -1,5 +1,6 @@
 # ShadowsocksR #
 下文我从https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki 复制过来的，仅供自己备份，具体请看原版。
+
 BitTorrent Sync：BHS55LP54SO7A434QBB5Z2O6B7A45B2BX  
 主页：[https://breakwa11.github.io/](https://breakwa11.github.io/)  
 Wiki：[https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki)  
